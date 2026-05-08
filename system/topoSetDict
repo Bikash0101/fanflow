@@ -1,0 +1,36 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class dictionary;
+    object topoSetDict;
+}
+
+actions
+(
+    {
+        name fanCellSet;
+        type cellSet;
+        action new;
+        source boxToCell;
+        box (2.8 1.8 -1) (3.2 2.2 1); // 0.4m square fan
+    }
+    {
+        name fanZone;
+        type cellZoneSet;
+        action new;
+        source setToCellZone;
+        set fanCellSet;
+    }
+
+    // Add this inside the actions list in your topoSetDict
+    {
+        name outletFaces;
+        type faceSet;
+        action new;
+        source boxToFace;
+        // Grabs faces on the right wall (x=6) between y=1.5 and y=2.5
+        box (5.99 1.5 -1) (6.01 2.5 1); 
+    }
+
+);

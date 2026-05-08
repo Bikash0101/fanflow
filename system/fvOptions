@@ -1,0 +1,22 @@
+FoamFile 
+{ 
+    version 2.0; 
+    format ascii; 
+    class dictionary; 
+    object fvOptions; 
+}
+
+fan
+{
+    type            meanVelocityForce;
+    active          yes;
+
+    meanVelocityForceCoeffs
+    {
+        selectionMode   cellZone;
+        cellZone        fanZone;
+        fields         (U);
+        Ubar            (1 0 0);   // adjust direction if needed
+        relaxation      0.3;
+    }
+}

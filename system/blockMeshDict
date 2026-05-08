@@ -1,0 +1,39 @@
+FoamFile { version 2.0; format ascii; class dictionary; object blockMeshDict; }
+
+vertices
+(
+    (0 0 0) (6 0 0) (6 4 0) (0 4 0) // Front
+    (0 0 0.1) (6 0 0.1) (6 4 0.1) (0 4 0.1) // Back
+);
+
+blocks
+(
+    hex (0 1 2 3 4 5 6 7) fanZone (60 40 1) simpleGrading (1 1 1)
+);
+
+edges ();
+
+boundary
+(
+    walls
+    {
+        type wall;
+        faces 
+        (
+            (0 4 7 3)   // Left wall
+            (0 1 5 4)   // Bottom wall
+            (3 7 6 2)   // Top wall
+            (1 2 6 5)   // Outlet wall
+        );
+    }
+    // outlet
+    // {
+    //     type patch;      // Use 'patch' for inlet/outlet
+    //     faces ((1 2 6 5));
+    // }
+    frontAndBack
+    {
+        type empty;
+        faces ((0 3 2 1) (4 5 6 7));
+    }
+);

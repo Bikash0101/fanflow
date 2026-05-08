@@ -1,0 +1,11 @@
+# Ignore all folders starting with a number
+[0-9]*
+
+# BUT do not ignore the '0' folder
+!0/
+
+# Also ignore other large OpenFOAM leftovers
+postProcessing/
+dynamicCode/
+*.log
+*.foam
