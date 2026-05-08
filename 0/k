@@ -13,11 +13,11 @@ boundaryField
 {
     walls         { type kLowReWallFunction; value uniform 0.001; }
     frontAndBack  { type empty; }
-    outlet
-    { 
-        type            inletOutlet;
-        inletValue      uniform 1e-05;
-        value           uniform 1e-05;
+    // outlet
+    // { 
+    //     type            inletOutlet;
+    //     inletValue      uniform 1e-05;
+    //     value           uniform 1e-05;
     
-    }
+    // }
 }

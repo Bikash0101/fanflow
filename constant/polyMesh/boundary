@@ -16,13 +16,13 @@ FoamFile
 }
 // * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
 
-3
+2
 (
     walls
     {
         type            wall;
         inGroups        1(wall);
-        nFaces          190;
+        nFaces          200;
         startFace       4700;
     }
     frontAndBack
@@ -30,13 +30,7 @@ FoamFile
         type            empty;
         inGroups        1(empty);
         nFaces          4800;
-        startFace       4890;
-    }
-    outlet
-    {
-        type            patch;
-        nFaces          10;
-        startFace       9690;
+        startFace       4900;
     }
 )
 

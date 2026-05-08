@@ -24,13 +24,13 @@ actions
     }
 
     // Add this inside the actions list in your topoSetDict
-    {
-        name outletFaces;
-        type faceSet;
-        action new;
-        source boxToFace;
-        // Grabs faces on the right wall (x=6) between y=1.5 and y=2.5
-        box (5.99 1.5 -1) (6.01 2.5 1); 
-    }
+    // {
+    //     name outletFaces;
+    //     type faceSet;
+    //     action new;
+    //     source boxToFace;
+    //     // Grabs faces on the right wall (x=6) between y=1.5 and y=2.5
+    //     box (5.99 1.5 -1) (6.01 2.5 1); 
+    // }
 
 );

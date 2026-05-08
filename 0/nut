@@ -13,5 +13,5 @@ boundaryField
 {
     walls         { type nutkWallFunction; value uniform 0; }
     frontAndBack  { type empty; }
-    outlet        {type calculated; value uniform 0; }
+    // outlet        {type calculated; value uniform 0; }
 }
