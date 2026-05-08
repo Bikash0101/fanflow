@@ -16,21 +16,35 @@ FoamFile
 }
 // * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
 
-2
+4
 (
+    floor
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          1600;
+        startFace       138978;
+    }
+    ceiling
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          1600;
+        startFace       140578;
+    }
     walls
     {
         type            wall;
         inGroups        1(wall);
-        nFaces          200;
-        startFace       4700;
-    }
-    frontAndBack
-    {
-        type            empty;
-        inGroups        1(empty);
         nFaces          4800;
-        startFace       4900;
+        startFace       142178;
+    }
+    partition
+    {
+        type            wall;
+        inGroups        2(wall partition);
+        nFaces          2044;
+        startFace       146978;
     }
 )
 

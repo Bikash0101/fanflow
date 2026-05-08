@@ -10,32 +10,12 @@ FoamFile
     version     2.0;
     format      ascii;
     arch        "LSB;label=32;scalar=64";
-    class       cellSet;
-    location    "constant/polyMesh/sets";
-    object      fanZone;
+    class       regIOobject;
+    location    "constant/polyMesh";
+    object      pointZones;
 }
 // * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
 
-
-16
-(
-1288
-1289
-1290
-1291
-1228
-1229
-1230
-1231
-1168
-1169
-1170
-1171
-1108
-1109
-1110
-1111
-)
-
+0()
 
 // ************************************************************************* //

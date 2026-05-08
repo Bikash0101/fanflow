@@ -1,0 +1,41 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      createBafflesDict;
+}
+
+// Only convert faceZones (partitions) into physical baffles
+invert false;
+internalFacesOnly true;
+fields false;
+
+baffles
+{
+    partition
+    {
+        type        faceZone;
+        zoneName    partitionZone;
+        
+        patches
+        {
+            owner
+            {
+                name            partition;
+                type            wall;
+            }
+            neighbour
+            {
+                name            partition;
+                type            wall;
+            }
+        }
+    }
+
+    /* 
+       Note: 'fanZone' is excluded here because it is defined as a 
+       cellZoneSet in your topoSetDict. Your fvOptions will handle 
+        the fan physics volumetrically instead of as a baffle.
+    */
+}

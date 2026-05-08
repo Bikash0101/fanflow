@@ -14,7 +14,7 @@ simulationType  transient; // Mandatory for startup behavior
 startFrom       startTime;
 startTime       0;
 stopAt          endTime;
-endTime         25;        // Total seconds to simulate
+endTime         15;        // Total seconds to simulate
 
 // Time step: Must be small enough for stability (CFL < 1)
 deltaT          1;     

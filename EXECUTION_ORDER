@@ -1,0 +1,11 @@
+Recommended Workflow Order:
+
+foamCleanTutorials: removes old cases geometry
+blockMesh: Generates the base background mesh.
+checkMesh: (Added) Highly recommended here to ensure the base mesh has no errors before adding complexity.
+topoSet: Defines the faceZone (for partitions) and cellZone (for your fan).
+createBaffles -overwrite: Splits the internal faceZone into physical walls.
+createPatch -overwrite: Converts the selected faces on your boundary into your outlet.
+checkMesh: (Added) Crucial at this stage! This verifies that the baffles and patches were created 
+            correctly without creating non-manifold or "illegal" faces.
+pimpleFoam: Starts the actual simulation.
